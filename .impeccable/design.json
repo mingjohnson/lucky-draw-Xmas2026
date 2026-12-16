@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "title": "Design System: Bingo Image Lucky Draw \u2014 X'MAS 2026 GAMETENDO",
+  "extensions": {
+    "colorMeta": {
+      "night": {
+        "role": "world",
+        "displayName": "Night",
+        "canonical": "#360b76",
+        "tonalRamp": [
+          "#2a0a5e",
+          "#360b76",
+          "#401487",
+          "#5a2ea6",
+          "#d9c8f5"
+        ]
+      },
+      "cream": {
+        "role": "panel",
+        "displayName": "Cream",
+        "canonical": "#fbf4e6",
+        "tonalRamp": [
+          "#f3e9d2",
+          "#fbf4e6",
+          "#fffdf6"
+        ]
+      },
+      "brown": {
+        "role": "structure",
+        "displayName": "Wood Brown",
+        "canonical": "#8a4a2b",
+        "tonalRamp": [
+          "#3a2410",
+          "#5e2f16",
+          "#8a4a2b",
+          "#7a5a3a"
+        ]
+      },
+      "gold": {
+        "role": "ritual",
+        "displayName": "Gold",
+        "canonical": "#f2b33d",
+        "tonalRamp": [
+          "#c8850f",
+          "#f2b33d",
+          "#ffc95c",
+          "#ffd86b",
+          "#fff8e1"
+        ]
+      },
+      "red": {
+        "role": "action",
+        "displayName": "Present Red",
+        "canonical": "#c8262e",
+        "tonalRamp": [
+          "#9e1a21",
+          "#c8262e"
+        ]
+      },
+      "green": {
+        "role": "semantic",
+        "displayName": "Tree Green",
+        "canonical": "#1f5c34",
+        "tonalRamp": [
+          "#1f5c34",
+          "#7ee2a8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Winner caption only \u2014 Press Start 2P 16px, projection distance.",
+        "fontFamily": "'Press Start 2P', monospace",
+        "ramp": [
+          16
+        ]
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Brand wordmark and DRAW! hero label.",
+        "fontFamily": "'Press Start 2P', monospace",
+        "ramp": [
+          13
+        ]
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card headers, stage prompt.",
+        "fontFamily": "'Press Start 2P', monospace",
+        "ramp": [
+          10,
+          11
+        ]
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Helper copy, inputs, pool/history labels, toasts.",
+        "fontFamily": "'Silkscreen', monospace",
+        "ramp": [
+          10,
+          11,
+          12
+        ]
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Stat pills, badges, CALL ribbon, button microcopy. Pixel display face; judged on captures, not px floors.",
+        "fontFamily": "'Press Start 2P', monospace",
+        "ramp": [
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "shadows": [
+      {
+        "name": "px",
+        "value": "6px 6px 0 rgba(0,0,0,0.35)",
+        "purpose": "Top-level cards and the DRAW! hero."
+      },
+      {
+        "name": "px-sm",
+        "value": "4px 4px 0 rgba(0,0,0,0.3)",
+        "purpose": "Secondary buttons, pills, small panels."
+      },
+      {
+        "name": "px-chip",
+        "value": "3px 3px 0 rgba(0,0,0,0.4)",
+        "purpose": "Header chips, badges, hovered pool tiles."
+      },
+      {
+        "name": "press",
+        "value": "translate(2px,2px) with shadow shrinking to 1-3px",
+        "purpose": "Button sink-on-press."
+      },
+      {
+        "name": "winner-aura",
+        "value": "inset 0 0 0 4px #f2b33d, inset 0 0 48px rgba(242,179,61,0.35)",
+        "purpose": "The one licensed glow \u2014 inset gold aura on the stage frame, winner state only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-standard",
+        "value": "0.15-0.2s, often steps(2-3)",
+        "purpose": "Routine transitions keep the chiptune feel."
+      },
+      {
+        "name": "shuffle-pulse",
+        "value": "0.28s steps(2) infinite, scale(1) to scale(1.02)",
+        "purpose": "Stage while shuffling."
+      },
+      {
+        "name": "winner-reveal",
+        "value": "0.4s steps(5), opacity 0 + scale(0.85) to full",
+        "purpose": "Winning image entrance \u2014 a stepped pixel pop, no smooth overshoot."
+      },
+      {
+        "name": "confetti",
+        "value": "party palette (red/green/gold/cream/white), full-screen canvas, win only",
+        "purpose": "Celebration burst."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "shuffle becomes shuffleFade 0.5s opacity fade; winner reveal a plain fade; confetti suppressed in JS via matchMedia",
+        "purpose": "prefers-reduced-motion variant."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "rail-drop",
+        "value": "1240px",
+        "purpose": "History rail drops below a two-column grid."
+      },
+      {
+        "name": "single-column",
+        "value": "860px",
+        "purpose": "One-column stack; stage orders first (order: -1)."
+      }
+    ],
+    "iconography": {
+      "style": "Party pixel-art brand kit (logo, quest box, coin, gift, wreath, tree, santa, snowman, bell, candy cane, sled, gingerbread house) as embedded 256px data URIs in an ASSETS map; img.pix tags carry 1px placeholder src and are hydrated at render. image-rendering: pixelated. No emoji chrome; glyphs limited to sound toggle, ribbon star, reset."
+    }
+  }
+}
