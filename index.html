@@ -44,7 +44,7 @@
             color: var(--ink);
             min-height: 100vh;
             line-height: 1.5;
-            font-size: 13px;
+            font-size: 27px;
         }
 
         /* pixel stars + snow ground */
@@ -135,8 +135,8 @@
         .brand-logo { height: 44px; display: block; }
         .brand-logo img { height: 44px; display: block; }
 
-        .brand-text h1 { font-family: var(--px); font-size: 13px; color: #fff; letter-spacing: 0; line-height: 1.5; }
-        .brand-text p { font-family: var(--px); font-size: 8px; color: var(--gold); margin-top: 6px; }
+        .brand-text h1 { font-family: var(--px); font-size: 27px; color: #fff; letter-spacing: 0; line-height: 1.5; }
+        .brand-text p { font-family: var(--px); font-size: 19px; color: var(--gold); margin-top: 6px; }
 
         .header-stats { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 
@@ -150,14 +150,12 @@
             box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.4);
             border-radius: 0;
             font-family: var(--px);
-            font-size: 9px;
+            font-size: 19px;
             color: #fff;
             white-space: nowrap;
         }
         .stat-pill img { height: 20px; display: block; }
         .stat-pill span[id] { color: var(--gold); font-weight: 400; }
-        .stat-pill.saved span[id] { color: #7ee2a8; font-size: 8px; }
-
         .sound-toggle {
             display: inline-flex;
             align-items: center;
@@ -168,7 +166,7 @@
             border-radius: 0;
             padding: 6px 10px;
             font-family: var(--px);
-            font-size: 9px;
+            font-size: 19px;
             color: #fff;
         }
         .sound-toggle:hover { background: var(--night); }
@@ -189,6 +187,8 @@
             gap: 18px;
             align-items: start;
         }
+        .main-container.pool-hidden { grid-template-columns: minmax(0, 1fr) 370px; }
+        .main-container.pool-hidden > #imagePoolSection { display: none; }
 
         .card {
             background: var(--cream);
@@ -210,19 +210,21 @@
         .card-title {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 4px;
             font-family: var(--px);
-            font-size: 10px;
+            font-size: 25px;
             color: var(--brown-dark);
             font-weight: 400;
         }
+        .card:not(.stage-card) .card-title { font-size: 18.0625px; }
+        .card:not(.stage-card) .card-title .badge-count { font-size: 15.895px; }
 
         .badge-count {
             background: var(--gold);
             color: var(--brown-dark);
             border: 2px solid var(--brown);
             font-family: var(--px);
-            font-size: 9px;
+            font-size: 22px;
             border-radius: 0;
             padding: 4px 7px;
             min-width: 26px;
@@ -254,7 +256,7 @@
             background: var(--cream-2);
             color: var(--ink-2);
             font-family: var(--px);
-            font-size: 8px;
+            font-size: 22px;
             padding: 9px 4px;
             border-radius: 0;
         }
@@ -276,8 +278,8 @@
         .drop-zone:hover, .drop-zone.dragover { border-color: var(--red); background: var(--gold-soft); }
         .drop-zone .drop-icon { display: block; margin-bottom: 8px; }
         .drop-zone .drop-icon img { height: 34px; }
-        .drop-zone p { font-family: var(--px); font-size: 9px; color: var(--brown-dark); line-height: 1.6; }
-        .drop-zone > span:not(.drop-icon) { font-size: 10px; color: var(--ink-2); }
+        .drop-zone p { font-family: var(--px); font-size: 17px; color: var(--brown-dark); line-height: 1.6; }
+        .drop-zone > span:not(.drop-icon) { font-size: 18.36px; color: var(--ink-2); }
 
         .url-textarea {
             width: 100%;
@@ -288,14 +290,14 @@
             background: #fff;
             padding: 10px 12px;
             font-family: var(--sx);
-            font-size: 12px;
+            font-size: 17px;
             line-height: 1.6;
             color: var(--ink);
         }
         .url-textarea::placeholder { color: var(--ink-2); }
         .url-textarea:focus { outline: none; border-color: var(--red); box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.25); }
 
-        .helper-hint { font-size: 11px; color: var(--ink-2); margin: 8px 0 12px; }
+        .helper-hint { font-size: 17px; color: var(--ink-2); margin: 8px 0 12px; }
         .helper-hint strong { color: var(--brown-dark); font-weight: 700; }
 
         /* ==========================================================================
@@ -309,7 +311,7 @@
             border: 3px solid var(--brown);
             border-radius: 0;
             font-family: var(--px);
-            font-size: 9px;
+            font-size: 25px;
             padding: 12px 14px;
             box-shadow: var(--shadow-px-sm);
             transition: none;
@@ -324,7 +326,7 @@
             color: var(--red);
             border-width: 3px;
             padding: 6px 10px;
-            font-size: 8px;
+            font-size: 25px;
             box-shadow: none;
         }
         .btn-danger-soft:hover:not(:disabled) { background: var(--red); color: #fff; }
@@ -332,7 +334,7 @@
         .btn-sample { width: 100%; background: var(--red); color: #fff; }
         .btn-sample:hover:not(:disabled) { background: var(--red-dark); }
 
-        .btn-restore { width: 100%; background: #fff; color: var(--ink-2); font-size: 8px; padding: 10px; }
+        .btn-restore { width: auto; background: #fff; color: var(--ink-2); font-size: 17px; padding: 10px; }
         .btn-restore:hover:not(:disabled) { color: var(--brown-dark); background: var(--gold-soft); }
         .btn:disabled { opacity: 0.45; box-shadow: none; }
 
@@ -343,13 +345,13 @@
             margin: 12px 0 8px;
             color: var(--ink-2);
             font-family: var(--px);
-            font-size: 7px;
+            font-size: 15px;
             letter-spacing: 0;
         }
         .divider-or::before, .divider-or::after { content: ""; flex: 1; height: 3px; background: var(--brown); }
 
         .pool-controls { margin: 14px 0 8px; }
-        .pool-controls h3 { font-family: var(--px); font-size: 8px; color: var(--brown-dark); font-weight: 400; }
+        .pool-controls h3 { font-family: var(--px); font-size: 12.92px; color: var(--brown-dark); font-weight: 400; }
         .pool-controls h3 span { color: var(--brown-dark); }
 
         /* ==========================================================================
@@ -382,7 +384,7 @@
         }
 
         .pool-label {
-            font-size: 9px;
+            font-size: 25px;
             font-weight: 700;
             color: var(--ink-2);
             text-align: center;
@@ -404,7 +406,7 @@
             background: var(--cream);
             color: var(--ink-2);
             font-family: var(--sx);
-            font-size: 10px;
+            font-size: 21px;
             font-weight: 700;
             line-height: 1;
             display: grid;
@@ -436,7 +438,7 @@
             align-items: center;
             gap: 8px;
             font-family: var(--px);
-            font-size: 10px;
+            font-size: 21px;
             color: var(--gold);
             font-weight: 400;
         }
@@ -446,7 +448,7 @@
             color: var(--brown-dark);
             border: 2px solid var(--brown);
             font-family: var(--px);
-            font-size: 8px;
+            font-size: 17px;
             border-radius: 0;
             padding: 5px 8px;
             white-space: nowrap;
@@ -481,8 +483,8 @@
         .showcase-placeholder { text-align: center; padding: 28px; max-width: 44ch; }
         .showcase-placeholder .big-emoji { margin-bottom: 10px; }
         .showcase-placeholder .big-emoji img { width: 130px; filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.4)); }
-        .showcase-placeholder h3 { font-family: var(--px); font-size: 11px; color: #fff; margin-bottom: 10px; line-height: 1.8; }
-        .showcase-placeholder p { font-size: 11px; color: #d9c8f5; }
+        .showcase-placeholder h3 { font-family: var(--px); font-size: 22px; color: #fff; margin-bottom: 10px; line-height: 1.8; }
+        .showcase-placeholder p { font-size: 22px; color: #d9c8f5; }
         .showcase-placeholder strong { color: var(--gold); font-weight: 700; }
 
         .showcase-img {
@@ -510,7 +512,7 @@
             border: 3px solid var(--brown);
             box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.4);
             font-family: var(--px);
-            font-size: 9px;
+            font-size: 19px;
             padding: 7px 10px;
             border-radius: 0;
             opacity: 0;
@@ -522,8 +524,8 @@
         .winner-badge-ribbon.visible { opacity: 1; transform: translateY(0); }
 
         .drawn-caption-box { text-align: center; margin: 14px 0 4px; min-height: 60px; }
-        .drawn-caption { font-family: var(--px); font-size: 16px; color: var(--brown-dark); font-weight: 400; line-height: 1.7; }
-        .drawn-substatus { font-size: 11px; color: var(--ink-2); margin-top: 6px; }
+        .drawn-caption { font-family: var(--px); font-size: 32px; color: var(--brown-dark); font-weight: 400; line-height: 1.7; }
+        .drawn-substatus { font-size: 22px; color: var(--ink-2); margin-top: 6px; }
 
         .stage-actions { margin-top: 12px; }
 
@@ -538,7 +540,7 @@
             border: 4px solid var(--brown);
             border-radius: 0;
             font-family: var(--px);
-            font-size: 14px;
+            font-size: 28px;
             padding: 18px;
             box-shadow: var(--shadow-px);
         }
@@ -546,9 +548,6 @@
         .btn-draw-hero:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.35); }
         .btn-draw-hero:disabled { background: var(--cream-2); color: var(--ink-2); box-shadow: none; }
         .btn-draw-hero img { height: 24px; }
-
-        .secondary-stage-actions { margin-top: 10px; display: flex; gap: 10px; }
-        .secondary-stage-actions .btn { flex: 1; }
 
         /* ==========================================================================
            HISTORY
@@ -575,7 +574,7 @@
             border: 2px solid var(--brown);
             color: var(--brown-dark);
             font-family: var(--px);
-            font-size: 8px;
+            font-size: 17px;
             border-radius: 0;
             flex-shrink: 0;
         }
@@ -593,7 +592,7 @@
         }
 
         .history-label {
-            font-size: 11px;
+            font-size: 22px;
             font-weight: 700;
             white-space: nowrap;
             overflow: hidden;
@@ -607,7 +606,7 @@
             grid-column: 1 / -1;
             text-align: center;
             color: var(--ink-2);
-            font-size: 11px;
+            font-size: 14.96px;
             line-height: 1.8;
             padding: 20px 12px;
             border: 3px dashed var(--brown);
@@ -641,7 +640,7 @@
             box-shadow: var(--shadow-px-sm);
             border-radius: 0;
             font-family: var(--px);
-            font-size: 9px;
+            font-size: 19px;
             line-height: 1.7;
             padding: 12px 18px;
             animation: toastUp 0.2s steps(3);
@@ -686,15 +685,18 @@
         @media (max-width: 1240px) {
             .main-container { grid-template-columns: 340px minmax(0, 1fr); }
             .main-container > section:last-child { grid-column: 1 / -1; }
+            .main-container.pool-hidden { grid-template-columns: minmax(0, 1fr) 340px; }
+            .main-container.pool-hidden > section:last-child { grid-column: auto; }
             .stage-card { position: static; }
         }
         @media (max-width: 860px) {
             .main-container { grid-template-columns: 1fr; padding: 14px 14px 48px; }
+            .main-container.pool-hidden { grid-template-columns: 1fr; }
             .header-inner { padding: 10px 14px; }
             .showcase-frame { min-height: 260px; }
             .stage-column { order: -1; }
             .stage-card { position: static; }
-            .brand-text h1 { font-size: 10px; }
+            .brand-text h1 { font-size: 19px; }
         }
     </style>
 </head>
@@ -724,29 +726,29 @@
                 <div class="stat-pill drawn" title="Images already called in this round"><img class="pix" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="coin" alt=""><span>DRAWN</span>
                     <span id="headerDrawnCount">0</span>
                 </div>
-                <div class="stat-pill saved" title="Your image pool and draw history are automatically saved in this browser and restored on your next visit"><img class="pix" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="wreath" alt="">
-                    <span id="saveStatusText">Auto-save on</span>
-                </div>
                 <button type="button" id="soundToggleBtn" class="sound-toggle" aria-label="Toggle Sound Effects">
                     <span id="soundIcon">♪</span>
                     <span id="soundText">Sound On</span>
+                </button>
+                <button type="button" id="poolToggleBtn" class="sound-toggle" aria-controls="imagePoolSection" aria-expanded="false">
+                    Show Pool
                 </button>
             </div>
         </div>
     </header>
 
     <!-- Main 3-Column Dashboard -->
-    <main class="main-container">
+    <main class="main-container pool-hidden">
 
         <!-- COLUMN 1: IMAGE INPUT & REMAINING POOL -->
-        <section class="card" aria-label="Image Pool Setup">
+        <section class="card" id="imagePoolSection" aria-label="Image Pool Setup">
             <div class="card-header">
                 <h2 class="card-title">
                     <span>IMAGE POOL</span>
                     <span id="poolBadgeCount" class="badge-count">0</span>
                 </h2>
                 <button type="button" id="clearAllBtn" class="btn btn-danger-soft" title="Delete all uploaded and drawn images">
-                    Clear All
+                    Clear
                 </button>
             </div>
 
@@ -837,11 +839,6 @@
                         <span id="drawBtnText">DRAW!</span>
                     </button>
 
-                    <div class="secondary-stage-actions">
-                        <button type="button" id="resetRoundBtn" class="btn btn-restore" disabled>
-                            ↺ Reset Round — Restore All Drawn
-                        </button>
-                    </div>
                 </div>
             </div>
         </section>
@@ -853,6 +850,9 @@
                     <span>DRAWN HISTORY</span>
                     <span id="historyBadgeCount" class="badge-count emerald">0</span>
                 </h2>
+                <button type="button" id="resetRoundBtn" class="btn btn-restore" disabled>
+                    Reset
+                </button>
             </div>
 
             <div class="card-body">
@@ -989,7 +989,6 @@
             let saveTimer = null;
             let quotaWarned = false;
             async function performSave() {
-                if (els.saveStatusText) els.saveStatusText.textContent = 'Saving…';
                 const ok = await Persistence.save({
                     v: 1,
                     pool: state.pool,
@@ -997,7 +996,6 @@
                     soundEnabled: state.soundEnabled,
                     savedAt: new Date().toISOString()
                 });
-                if (els.saveStatusText) els.saveStatusText.textContent = ok ? 'Saved ✓' : 'Auto-save off';
                 if (!ok && !quotaWarned) {
                     quotaWarned = true;
                     showToast('Browser storage is full — changes will not be kept after you leave.');
@@ -1027,6 +1025,8 @@
                 headerRemainingCount: document.getElementById('headerRemainingCount'),
                 headerDrawnCount: document.getElementById('headerDrawnCount'),
                 soundToggleBtn: document.getElementById('soundToggleBtn'),
+                poolToggleBtn: document.getElementById('poolToggleBtn'),
+                mainContainer: document.querySelector('.main-container'),
                 soundIcon: document.getElementById('soundIcon'),
                 soundText: document.getElementById('soundText'),
 
@@ -1057,7 +1057,6 @@
 
                 historyBadgeCount: document.getElementById('historyBadgeCount'),
                 historyGrid: document.getElementById('historyGrid'),
-                saveStatusText: document.getElementById('saveStatusText'),
                 toastContainer: document.getElementById('toastContainer'),
                 confettiCanvas: document.getElementById('confettiCanvas')
             };
@@ -1693,6 +1692,13 @@
                 els.soundIcon.innerHTML = state.soundEnabled ? SOUND_ICON_ON : SOUND_ICON_OFF;
                 els.soundText.textContent = state.soundEnabled ? 'Sound On' : 'Muted';
                 scheduleSave();
+            });
+
+            // Toggle Image Pool visibility for a cleaner draw-stage view.
+            els.poolToggleBtn.addEventListener('click', () => {
+                const poolIsHidden = els.mainContainer.classList.toggle('pool-hidden');
+                els.poolToggleBtn.textContent = poolIsHidden ? 'Show Pool' : 'Hide Pool';
+                els.poolToggleBtn.setAttribute('aria-expanded', String(!poolIsHidden));
             });
 
             // Keyboard shortcut: Spacebar to draw when not typing in an input
